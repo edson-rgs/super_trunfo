@@ -129,7 +129,20 @@ printf("Número de pontos turísticos: %d\n", pontosTuristicos2);
 printf("Densidade populacional: %.2f habitantes/km²\n", densidadePopulacional2);
 printf("PIB per capita: R$ %.2f\n", perCapita2);
 
-return 0;
+// --- Comparação das Cartas ---
+
+// Comparação fixa por População
+printf("\n--- Comparação de cartas (Atributo: População) ---\n\n");
+printf("Carta 1 - %s (%c): %d\n", nomeCidade1, estado1, populacao1);
+printf("Carta 2 - %s (%c): %d\n\n", nomeCidade2, estado2, populacao2);
+if (populacao1 > populacao2) {
+    printf("Resultado: Carta 1 (%s) venceu!\n", nomeCidade1);
+} else if (populacao2 > populacao1) {
+    printf("Resultado: Carta 2 (%s) venceu!\n", nomeCidade2);
+} else {
+    printf("Resultado: Empate!\n");
 }
 
+return 0;
 
+}
